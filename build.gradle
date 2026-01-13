@@ -2,8 +2,7 @@ plugins {
     id 'java'
 }
 
-group = 'net.hytribes'
-version = '1.0.0-SNAPSHOT'
+// Group and version are loaded from gradle.properties
 
 repositories {
     mavenCentral()
@@ -22,12 +21,13 @@ dependencies {
 
 java {
     toolchain {
-        languageVersion = JavaLanguageVersion.of(17)
+        // User instruction: Ensure compatibility with Java 25
+        languageVersion = JavaLanguageVersion.of(25)
     }
 }
 
 processResources {
     filesMatching('manifest.json') {
-        expand(version: version)
+        expand(version: project.version)
     }
 }
