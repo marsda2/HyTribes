@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "name": "HyTribes",
+  "id": "hytribes",
+  "version": "${version}",
+  "mainClass": "net.hytribes.HyTribesPlugin",
+  "description": "Hardcore Survival & Tribal Warfare System"
+}

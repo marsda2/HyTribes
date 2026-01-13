@@ -1,7 +1,0 @@
-{
-  "overrides": {
-    "hytale:stone": 0.2,       
-    "hytale:iron_ore": 0.5,  
-    "hytale:plate_armor": 25.0
-  }
-}

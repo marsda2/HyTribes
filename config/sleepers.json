@@ -1,4 +1,0 @@
-{
-  "mode": "ALWAYS_SPAWN",
-  "vulnerability": { "can_be_looted": true, "can_be_killed": true }
-}
