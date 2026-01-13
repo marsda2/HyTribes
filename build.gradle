@@ -1,0 +1,27 @@
+plugins {
+    id 'java'
+}
+
+group = 'com.hytribes'
+version = '1.0.0-SNAPSHOT'
+
+repositories {
+    mavenCentral()
+    flatDir {
+        dirs 'libs'
+    }
+}
+
+dependencies {
+    // Put the Hytale API jar in the 'libs' folder and rename it to 'hytale-api.jar'
+    // or change the name below to match your file.
+    compileOnly name: 'hytale-api' 
+    
+    implementation 'com.google.code.gson:gson:2.10.1'
+}
+
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(17)
+    }
+}
