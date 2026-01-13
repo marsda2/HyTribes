@@ -1,0 +1,25 @@
+{
+  "default_rank": "RECRUIT",
+  "ranks": {
+    "LEADER": {
+      "priority": 100,
+      "display_name": "Jefe de Guerra",
+      "permissions": ["*"]
+    },
+    "OFFICER": {
+      "priority": 80,
+      "display_name": "Oficial",
+      "permissions": ["DOOR_ACCESS", "CHEST_ACCESS", "INVITE", "SET_HOME"]
+    },
+    "MEMBER": {
+      "priority": 50,
+      "display_name": "Guerrero",
+      "permissions": ["DOOR_ACCESS", "CHEST_ACCESS", "TP_HOME"]
+    },
+    "RECRUIT": {
+      "priority": 10,
+      "display_name": "Esclavo",
+      "permissions": ["DOOR_ACCESS"] 
+    }
+  }
+}

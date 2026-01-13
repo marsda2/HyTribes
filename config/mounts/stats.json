@@ -1,0 +1,4 @@
+{
+  "hytale:triceratops": { "slots": 54, "max_load": 800.0 },
+  "hytale:pteranodon": { "slots": 9, "max_load": 150.0 }
+}
